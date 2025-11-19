@@ -1,0 +1,70 @@
+<div class="contenedor">
+  <div class="formulario-card">
+    <h1>Crear Nueva Clínica</h1>
+
+    <form (ngSubmit)="guardarClinica()">
+      <div class="form-grupo">
+        <label for="nombre">Nombre *</label>
+        <input
+          type="text"
+          id="nombre"
+          [(ngModel)]="clinica.nombre"
+          name="nombre"
+          placeholder="Ingrese el nombre de la clínica"
+          required>
+      </div>
+
+      <div class="form-grupo">
+        <label for="direccion">Dirección *</label>
+        <input
+          type="text"
+          id="direccion"
+          [(ngModel)]="clinica.direccion"
+          name="direccion"
+          placeholder="Ingrese la dirección"
+          required>
+      </div>
+
+      <div class="form-grupo">
+        <label for="cantidadCamas">Cantidad de Camas *</label>
+        <input
+          type="number"
+          id="cantidadCamas"
+          [(ngModel)]="clinica.cantidadCamas"
+          name="cantidadCamas"
+          placeholder="Ingrese la cantidad de camas"
+          min="1"
+          required>
+      </div>
+
+      <div class="form-grupo">
+        <label for="telefono">Teléfono</label>
+        <input
+          type="text"
+          id="telefono"
+          [(ngModel)]="clinica.telefono"
+          name="telefono"
+          placeholder="Ingrese el teléfono (opcional)">
+      </div>
+
+      <div class="form-grupo">
+        <label for="ciudad">Ciudad</label>
+        <input
+          type="text"
+          id="ciudad"
+          [(ngModel)]="clinica.ciudad"
+          name="ciudad"
+          placeholder="Ingrese la ciudad (opcional)">
+      </div>
+
+      <div class="botones">
+        <button type="button" class="boton-cancelar" (click)="cancelar()" [disabled]="enviando">
+          Cancelar
+        </button>
+        <button type="submit" class="boton-guardar" [disabled]="enviando">
+          {{ enviando ? 'Guardando...' : 'Guardar' }}
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

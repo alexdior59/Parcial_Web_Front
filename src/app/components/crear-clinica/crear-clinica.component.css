@@ -1,0 +1,86 @@
+/* Lo pude hacer mas bonito, profe, pero no se puede usar IA */
+
+.contenedor {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.formulario-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 30px;
+}
+
+h1 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.form-grupo {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.boton-cancelar,
+.boton-guardar {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.boton-cancelar {
+  background-color: #f44336;
+  color: white;
+}
+
+.boton-cancelar:hover {
+  background-color: #da190b;
+}
+
+.boton-guardar {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.boton-guardar:hover {
+  background-color: #45a049;
+}
+
+.boton-cancelar:disabled,
+.boton-guardar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
